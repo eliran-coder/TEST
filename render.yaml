@@ -1,0 +1,26 @@
+# פריסה מהירה ל-Render (https://render.com)
+# לאחר חיבור הריפו, Render יזהה את הקובץ הזה אוטומטית.
+services:
+  - type: web
+    name: voice-reminders
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: GOOGLE_REDIRECT_URI
+        sync: false
+      - key: TIMEZONE
+        value: Asia/Jerusalem
+      - key: LANGUAGE
+        value: he
+      - key: CLAUDE_MODEL
+        value: claude-opus-5

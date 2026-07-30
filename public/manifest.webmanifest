@@ -1,0 +1,20 @@
+{
+  "name": "תזכורות קוליות",
+  "short_name": "תזכורות",
+  "description": "הקלטה קולית בעברית -> תזכורת ב-Google Tasks + יומן, וסיכום ישיבות",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
